@@ -1,4 +1,11 @@
 # Underanalyzer 
+
+> **Internal fork maintained by vivid-stasis-revival for BVOClient.**
+> [Underanalyzer](https://github.com/UnderminersTeam/Underanalyzer) was originally created by [colinator27](https://github.com/colinator27) and developed by the [UnderminersTeam contributors](https://github.com/UnderminersTeam/Underanalyzer/graphs/contributors).
+> This fork is based on [`3a851340`](https://github.com/UnderminersTeam/Underanalyzer/commit/3a8513403f48dac1f51cf399c14e636c9594b5ae). See the [original license](LICENSE).
+>
+> This internal copy retains the upstream source code unchanged.
+
 GameMaker VM analysis, compiler, and decompiler library, for use in larger modding tools. Written in C#, with interfaces that map to existing structures in game data. Licensed under [MPL-2.0](https://mozilla.org/MPL/2.0/).
 
 Why? Existing tools have their own tools for this, but they are often tightly coupled to a large codebase (unnecessarily). This project has a much more narrow and testable scope, with its own lifecycle.
